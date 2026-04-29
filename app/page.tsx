@@ -1,9 +1,27 @@
-import React from 'react'
+import Navbar from "@/components/Navbar";
+import Hero from "@/components/Hero";
+import HowItWorks from "@/components/HowItWorks";
+import Features from "@/components/Features";
+import Pricing from "@/components/Pricing";
+import Testimonials from "@/components/Testimonials";
+import FAQ from "@/components/FAQ";
+import CTABanner from "@/components/CTABanner";
+import Footer from "@/components/Footer";
 
-function page() {
+export default function Home() {
   return (
-    <div></div>
-  )
+    <>
+      <Navbar />
+      <main>
+        <Hero />
+        <HowItWorks />
+        <Features />
+        <Pricing />
+        <Testimonials />
+        <FAQ />
+        <CTABanner />
+      </main>
+      <Footer />
+    </>
+  );
 }
-
-export default page
